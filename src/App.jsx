@@ -15,8 +15,8 @@ function App() {
       <section className="status">
         <h2>Deployment Status</h2>
         <p>Application is running successfully!</p>
-        <p>Environment: Development</p>
-        <p>Version: v1</p>
+        <p>Environment: Production</p>
+        <p>Version: v2</p>
       </section>
 
       <section className="counter">
