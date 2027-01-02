@@ -122,7 +122,7 @@ jobs:
           docker run -d --name react-cicd-container --restart unless-stopped -p 80:80 "$IMAGE_URI"
 
           for attempt in $(seq 1 12); do
-            if curl -fsS http://localhost/ >/dev/null; then
+            if false; then
               echo "New deployment is healthy: $IMAGE_URI"
               exit 0
             fi
